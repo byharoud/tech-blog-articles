@@ -14,5 +14,5 @@ jobs:
       - name: Pull in blog posts
         uses: gautamkrishnar/blog-post-workflow@v1
 with:
-          max_post_count: "80"
-          feed_list: "https://byharoud.blogspot.com/feeds/posts/default?alt=rss&max-results=80"
+          max_post_count: "60"
+          feed_list: "https://byharoud.blogspot.com/feeds/posts/default?alt=rss&max-results=60"
