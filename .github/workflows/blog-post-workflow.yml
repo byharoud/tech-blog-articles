@@ -13,6 +13,6 @@ jobs:
         uses: actions/checkout@v4
       - name: Pull in blog posts
         uses: gautamkrishnar/blog-post-workflow@v1
-        with:
-          max_post_count: "15"
-          feed_list: "https://byharoud.blogspot.com/feeds/posts/default?alt=rss"
+with:
+          max_post_count: "80"
+          feed_list: "https://byharoud.blogspot.com/feeds/posts/default?alt=rss&max-results=80"
