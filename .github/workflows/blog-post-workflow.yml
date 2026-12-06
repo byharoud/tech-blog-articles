@@ -6,13 +6,36 @@ on:
 
 jobs:
   update-readme-with-blog:
-    name: Update README with latest blog posts
+    name: Update README with categorized blog posts
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Pull in blog posts
+
+      - name: Pull Web & APIs posts
         uses: gautamkrishnar/blog-post-workflow@v1
-with:
-          max_post_count: "60"
-          feed_list: "https://byharoud.blogspot.com/feeds/posts/default?alt=rss&max-results=60"
+        with:
+          comment_tag_name: "WEB-APIS"
+          max_post_count: "25"
+          feed_list: "https://byharoud.blogspot.com/feeds/posts/default/-/Web%20%26%20APIs?alt=rss&max-results=25"
+
+      - name: Pull AI & Automation posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: "AI-AUTOMATION"
+          max_post_count: "25"
+          feed_list: "https://byharoud.blogspot.com/feeds/posts/default/-/AI%20%26%20Automation?alt=rss&max-results=25"
+
+      - name: Pull GitHub Repos posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: "GITHUB-REPOS"
+          max_post_count: "25"
+          feed_list: "https://byharoud.blogspot.com/feeds/posts/default/-/GitHub%20Repos?alt=rss&max-results=25"
+
+      - name: Pull CLI & DevTools posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: "CLI-DEVTOOLS"
+          max_post_count: "25"
+          feed_list: "https://byharoud.blogspot.com/feeds/posts/default/-/CLI%20%26%20DevTools?alt=rss&max-results=25"
