@@ -9,6 +9,7 @@
 
 ## AI & Automation
 <!-- AI-AUTOMATION:START -->
+- [Production RAG Architecture: Hybrid Search, Reranking, and Chunking Strategies](https://byharoud.blogspot.com/2026/12/production-rag-architecture-hybrid.html)
 - [Model Context Protocol (MCP) Explained: Connecting LLMs to Databases and Local Tools](https://byharoud.blogspot.com/2026/12/model-context-protocol-mcp-explained.html)
 - [Building Production AI Agents: LangGraph vs CrewAI vs AutoGen Compared](https://byharoud.blogspot.com/2026/12/building-production-ai-agents-langgraph.html)
 <!-- AI-AUTOMATION:END -->
