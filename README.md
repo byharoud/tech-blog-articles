@@ -2,6 +2,7 @@
 
 ## Web & APIs
 <!-- WEB-APIS:START -->
+- [Webhooks vs WebSockets vs Server-Sent Events (SSE): Real-Time Web Patterns Compared](https://byharoud.blogspot.com/2026/12/webhooks-vs-websockets-vs-server-sent.html)
 - [API Rate Limiting Explained: Token Bucket, Leaky Bucket, and Redis Implementation](https://byharoud.blogspot.com/2026/12/api-rate-limiting-explained-token.html)
 - [REST vs GraphQL vs gRPC: How to Choose the Right API Architecture in 2026](https://byharoud.blogspot.com/2026/12/rest-vs-graphql-vs-grpc-how-to-choose.html)
 - [Securing REST APIs: A Practical Guide to OAuth 2.0, JWT, and API Keys](https://byharoud.blogspot.com/2026/12/securing-rest-apis-practical-guide-to.html)
@@ -9,8 +10,9 @@
 
 ## AI & Automation
 <!-- AI-AUTOMATION:START -->
-- [Production RAG Architecture: Hybrid Search, Reranking, and Chunking Strategies](https://byharoud.blogspot.com/2026/12/production-rag-architecture-hybrid.html)
 - [Model Context Protocol (MCP) Explained: Connecting LLMs to Databases and Local Tools](https://byharoud.blogspot.com/2026/12/model-context-protocol-mcp-explained.html)
+- [Self-Hosted AI Workflow Automation with n8n: Building Resilient LLM Pipelines](https://byharoud.blogspot.com/2026/12/self-hosted-ai-workflow-automation-with.html)
+- [Production RAG Architecture: Hybrid Search, Reranking, and Chunking Strategies](https://byharoud.blogspot.com/2026/12/production-rag-architecture-hybrid.html)
 - [Building Production AI Agents: LangGraph vs CrewAI vs AutoGen Compared](https://byharoud.blogspot.com/2026/12/building-production-ai-agents-langgraph.html)
 <!-- AI-AUTOMATION:END -->
 
