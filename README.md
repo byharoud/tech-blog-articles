@@ -2,6 +2,7 @@
 
 ## Web & APIs
 <!-- WEB-APIS:START -->
+- [Mastering HTTP Caching: Cache-Control, ETag, and CDN Strategies for Faster APIs](https://byharoud.blogspot.com/2026/12/mastering-http-caching-cache-control.html)
 - [Webhooks vs WebSockets vs Server-Sent Events (SSE): Real-Time Web Patterns Compared](https://byharoud.blogspot.com/2026/12/webhooks-vs-websockets-vs-server-sent.html)
 - [API Rate Limiting Explained: Token Bucket, Leaky Bucket, and Redis Implementation](https://byharoud.blogspot.com/2026/12/api-rate-limiting-explained-token.html)
 - [REST vs GraphQL vs gRPC: How to Choose the Right API Architecture in 2026](https://byharoud.blogspot.com/2026/12/rest-vs-graphql-vs-grpc-how-to-choose.html)
