@@ -2,6 +2,7 @@
 
 ## Web & APIs
 <!-- WEB-APIS:START -->
+- [OpenAPI 3.1 & Swagger: Designing Contract-First APIs That Scale](https://byharoud.blogspot.com/2026/12/openapi-31-swagger-designing-contract.html)
 - [Mastering HTTP Caching: Cache-Control, ETag, and CDN Strategies for Faster APIs](https://byharoud.blogspot.com/2026/12/mastering-http-caching-cache-control.html)
 - [Webhooks vs WebSockets vs Server-Sent Events (SSE): Real-Time Web Patterns Compared](https://byharoud.blogspot.com/2026/12/webhooks-vs-websockets-vs-server-sent.html)
 - [API Rate Limiting Explained: Token Bucket, Leaky Bucket, and Redis Implementation](https://byharoud.blogspot.com/2026/12/api-rate-limiting-explained-token.html)
@@ -11,6 +12,7 @@
 
 ## AI & Automation
 <!-- AI-AUTOMATION:START -->
+- [Running Local LLMs in Production: Ollama, vLLM, and Quantization Trade-Offs](https://byharoud.blogspot.com/2026/12/running-local-llms-in-production-ollama.html)
 - [Model Context Protocol (MCP) Explained: Connecting LLMs to Databases and Local Tools](https://byharoud.blogspot.com/2026/12/model-context-protocol-mcp-explained.html)
 - [Self-Hosted AI Workflow Automation with n8n: Building Resilient LLM Pipelines](https://byharoud.blogspot.com/2026/12/self-hosted-ai-workflow-automation-with.html)
 - [Production RAG Architecture: Hybrid Search, Reranking, and Chunking Strategies](https://byharoud.blogspot.com/2026/12/production-rag-architecture-hybrid.html)
