@@ -2,6 +2,7 @@
 
 ## Web & APIs
 <!-- WEB-APIS:START -->
+- [Understanding CORS: Why Browsers Block Requests and How to Fix It Safely](https://byharoud.blogspot.com/2026/12/understanding-cors-why-browsers-block.html)
 - [OpenAPI 3.1 & Swagger: Designing Contract-First APIs That Scale](https://byharoud.blogspot.com/2026/12/openapi-31-swagger-designing-contract.html)
 - [Mastering HTTP Caching: Cache-Control, ETag, and CDN Strategies for Faster APIs](https://byharoud.blogspot.com/2026/12/mastering-http-caching-cache-control.html)
 - [Webhooks vs WebSockets vs Server-Sent Events (SSE): Real-Time Web Patterns Compared](https://byharoud.blogspot.com/2026/12/webhooks-vs-websockets-vs-server-sent.html)
