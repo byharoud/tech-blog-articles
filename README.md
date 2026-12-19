@@ -14,6 +14,7 @@
 
 ## AI & Automation
 <!-- AI-AUTOMATION:START -->
+- [AI Guardrails and Prompt Injection Defense: Securing Enterprise LLM Applications](https://byharoud.blogspot.com/2026/12/ai-guardrails-and-prompt-injection.html)
 - [Evaluating AI Systems: Automated Evals, LLM-as-a-Judge, and Regression Testing](https://byharoud.blogspot.com/2026/12/evaluating-ai-systems-automated-evals.html)
 - [Structured Outputs from LLMs: Enforcing JSON Schema and Tool Calling Reliably](https://byharoud.blogspot.com/2026/12/structured-outputs-from-llms-enforcing.html)
 - [Running Local LLMs in Production: Ollama, vLLM, and Quantization Trade-Offs](https://byharoud.blogspot.com/2026/12/running-local-llms-in-production-ollama.html)
