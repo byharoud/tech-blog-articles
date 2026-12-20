@@ -2,6 +2,7 @@
 
 ## Web & APIs
 <!-- WEB-APIS:START -->
+- [Building Resilient APIs with Idempotency Keys, Retries, and Circuit Breakers](https://byharoud.blogspot.com/2026/12/building-resilient-apis-with.html)
 - [API Pagination Best Practices: Offset vs Cursor vs Keyset Pagination](https://byharoud.blogspot.com/2026/12/api-pagination-best-practices-offset-vs.html)
 - [Understanding CORS: Why Browsers Block Requests and How to Fix It Safely](https://byharoud.blogspot.com/2026/12/understanding-cors-why-browsers-block.html)
 - [OpenAPI 3.1 & Swagger: Designing Contract-First APIs That Scale](https://byharoud.blogspot.com/2026/12/openapi-31-swagger-designing-contract.html)
