@@ -16,6 +16,7 @@
 
 ## AI & Automation
 <!-- AI-AUTOMATION:START -->
+- [Browser Automation with AI: Playwright, Headless Agents, and Reliable Scraping Workflows](https://byharoud.blogspot.com/2026/12/browser-automation-with-ai-playwright.html)
 - [Semantic Caching and Prompt Routing: Cutting LLM API Costs by Up to 70%](https://byharoud.blogspot.com/2026/12/semantic-caching-and-prompt-routing.html)
 - [AI Guardrails and Prompt Injection Defense: Securing Enterprise LLM Applications](https://byharoud.blogspot.com/2026/12/ai-guardrails-and-prompt-injection.html)
 - [Evaluating AI Systems: Automated Evals, LLM-as-a-Judge, and Regression Testing](https://byharoud.blogspot.com/2026/12/evaluating-ai-systems-automated-evals.html)
